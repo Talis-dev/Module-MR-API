@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📦 Module-MR (Multi Relay)
 > ESP8266-based Web-Controlled 32-Channel Relay Module
 
@@ -127,3 +128,7 @@ Este projeto está licenciado sob a **MIT License**.
 ## 🔖 Tags 
 
 `esp8266`, `pcf8574`, `relay`, `iot`, `webserver`, `home-automation`, `wifi`, `ota`, `wifimanager`, `uln2803`
+=======
+# Module-MR-API
+Este projeto transforma um ESP8266 em um servidor web local para controle de até 32 saídas digitais usando 4 expansores PCF8574, permitindo acionar relés ou cargas remotamente por uma interface web simples, responsiva e funcional.
+>>>>>>> 41fb56d4edc87c4b1519d88954ed5eb6b254267f
